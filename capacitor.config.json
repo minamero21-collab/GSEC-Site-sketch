@@ -1,0 +1,6 @@
+{
+  "appId": "com.gsec.sitesketch",
+  "appName": "GSEC Sketch",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

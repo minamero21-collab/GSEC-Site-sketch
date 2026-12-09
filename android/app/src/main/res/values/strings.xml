@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GSEC Sketch</string>
+    <string name="title_activity_main">GSEC Site Sketch</string>
+    <string name="package_name">com.gsec.sitesketch</string>
+    <string name="custom_url_scheme">com.gsec.sitesketch</string>
+</resources>
